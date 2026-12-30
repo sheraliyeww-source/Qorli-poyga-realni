@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Qorli poyga</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,600;0,700;1,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="g">
+<canvas id="c"></canvas><div id="grade" aria-hidden="true"></div>
+<div id="cnt"></div>
+<div id="hud" hidden><div>O'rin<b id="hP"></b></div><div>Marragacha<b id="hD"></b></div><div>Vaqt<b id="hT"></b></div></div>
+<div id="spd" hidden><b id="hS">0</b><span>km/soat</span><em id="gear"></em></div>
+<div id="turbo" hidden><span>TURBO<b id="tbV">100%</b></span><div><i id="tbI"></i></div></div><div id="prog" hidden><i></i></div><div id="toast" aria-live="polite"></div>
+<canvas id="map" width="192" height="256" hidden aria-label="Xarita"></canvas>
+<button class="ic" id="pz" aria-label="To'xtatib turish" hidden>❚❚</button>
+<div id="pad" hidden><span><button id="bL" aria-label="Chapga">◀</button><button id="bR" aria-label="O'ngga">▶</button></span><span><button id="bB" aria-label="Tormoz">▼</button><button id="bN">TURBO</button></span></div>
+<div id="menu"><div id="hint">Aylantiring · ikki barmoq bilan yaqinlashtiring</div><div id="box">
+<div id="win" hidden>
+<svg id="cup" viewBox="0 0 100 100" aria-label="Kubok"><g id="metal" fill="#ffcc33"><path d="M28 12h44v24c0 16-10 27-22 27S28 52 28 36z"/><path d="M28 18H12c0 17 8 26 20 27l-2-8c-7-2-10-6-11-12h9zM72 18h16c0 17-8 26-20 27l2-8c7-2 10-6 11-12h-9z"/><path d="M45 60h10v16H45zM32 76h36v8H32z"/></g><path fill="#7a4b22" d="M27 84h46v11H27z"/><path fill="#fff" opacity=".55" d="M34 16h6v22c0 7 2 12 5 16-7-4-11-12-11-21z"/><text id="num" x="50" y="44" text-anchor="middle" font-size="24" font-weight="700" fill="#10233d">1</text></svg>
+<img id="wcar" alt="G'olib mashina">
+</div>
+<h1 id="title">Qorli poyga</h1>
+<div id="rec" hidden>Yangi rekord</div>
+<p id="msg">3 km oqshomgi trassa · 7 ta raqib</p>
+<div id="main">
+<div id="cur"><span>Tanlangan mashina</span><b id="curN"></b></div>
+<div id="maps"><button data-m="0" type="button">O‘rmon</button><button data-m="1" type="button">Toshkent</button><button data-m="2" type="button">Cho‘l</button></div>
+<button id="go">Poygani boshlash</button>
+<button id="gbtn">Garaj</button>
+<button id="pick" hidden>Bosh menyu</button>
+</div>
+<div id="garage" hidden>
+<div id="nav"><button id="prev" aria-label="Oldingi mashina">‹</button><div><b id="gN"></b><span id="gT"></span></div><button id="next" aria-label="Keyingi mashina">›</button></div>
+<div id="tabs" role="tablist"><button type="button" data-t="car" aria-selected="true">Mashina</button><button type="button" data-t="col" aria-selected="false">Rang</button><button type="button" data-t="neo" aria-selected="false">Neon</button><button type="button" id="eye" aria-label="Panelni yig‘ish">▾</button></div>
+<div class="tab" data-t="car"><dl id="stats"><dt>Tezlik</dt><dd><i id="s1"></i></dd><dt>Tezlanish</dt><dd><i id="s2"></i></dd><dt>Boshqaruv</dt><dd><i id="s3"></i></dd></dl><div id="cars"></div></div>
+<div class="tab" data-t="col" hidden><div id="finish"></div><div id="tints"></div></div>
+<div class="tab" data-t="neo" hidden><div id="neon"></div></div>
+<button id="back">Tanlash</button>
+</div>
+</div></div>
+</div>
+<canvas id="fx"></canvas>
+<div id="pause" hidden><div><h1>Pauza</h1><button id="res">Davom etish</button><button id="home">Bosh menyu</button><button id="set" type="button" aria-expanded="false">Sozlamalar</button><div id="opts" hidden><button id="again">Qaytadan boshlash</button><button id="shd">Soyalar: yoqilgan</button><button id="grd"></button><button id="rfl"></button><button id="mbl"></button><button id="wet"></button><button id="rain"></button><button id="camb"></button><button id="snd">Ovoz: yoqilgan</button></div></div></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
